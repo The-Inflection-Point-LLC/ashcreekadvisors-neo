@@ -5,7 +5,7 @@ function Portfolio() {
   {
     id: 1,
     company: "7AC TECHNOLOGY LLC",
-    url: "https://www.emerson.com/en-us/news/corporate/7ac-acquisition",
+    url: "https://www.emerson.com",
     description: "7AC has been acquired by Emerson. 7AC provides new approach to air conditioning technology, developing extreme energy savings and the ability to maximize climate friendly refrigerants.",
     logo: "7AC_Logo.png"
   },
@@ -54,7 +54,7 @@ function Portfolio() {
   {
     id: 8,
     company: "FOUNDATION CREF",
-    url: "https://foundationcref.com",
+    url: "",
     description: "The Foundation CREF platform gives the investor/developer/builder the tools they need to generate superior profit margins on any property they purchase through the Foundation CREF platform. The platform can provide capital - single family loans up to $5mm and multifamily bridge loans up to $30mm.",
     logo: "/FOUNDATION_LOGO.png"
   },
