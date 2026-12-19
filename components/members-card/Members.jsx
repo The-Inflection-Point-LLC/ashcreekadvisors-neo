@@ -43,14 +43,6 @@ const members = [
     "fullDescription": "Managing director of consulting group specializing in start-up and middle market and specialty finance companies and treasurer of real estate group. Wide-ranging experience as Chairman, CEO, COO and CFO for NYSE/NASDAQ listed and private venture developed firms, including Global Telesystems Group, Arrow Electronics, Texas Gas Corporation, White Motor Credit Corporation and the Ford Motor Credit launch team. BA Vanderbilt, MBA Columbia."
   },
   {
-    "id": 5,
-    "name": "FLORENCE C. DIPAOLA",
-    "title": "MANAGING DIRECTOR",
-    "image": "/FLORENCE C. DIPAOLA.jpg",
-    "shortDescription": "Former senior financial services executive with diversified background in domestic and international leasing/lending – multiple industry sectors. Specialized in Big Ticket Tax Leveraged Leasing – structuring,",
-    "fullDescription": "Former senior financial services executive with diversified background in domestic and international leasing/lending – multiple industry sectors. Specialized in Big Ticket Tax Leveraged Leasing – structuring, advisory and syndications. Primary and secondary market focus related to investments. Related positions – Managing Director, Bank of America, and Credit Commercial de France. Senior Vice President, GE Capital, Transamerica Finance Corporation, MetLife Capital. Vice President, Citibank, Xerox Credit Corp."
-  },
-  {
     "id": 6,
     "name": "MITCHELL DICKEY",
     "title": "MANAGING DIRECTOR",
@@ -59,12 +51,28 @@ const members = [
     "fullDescription": "Management Consultant in professional services firms. 17 years as a serial entrepreneur; launched four companies – sold one, running one and is starting a new venture to scale behavioral health services. Prior to these activities spent 15 years as social science researcher at elite universities at the intersection of psychology and business, including research scientist at Yale School of Medicine. BA Kenyon College, PhD Yale University."
   },
   {
+    "id": 5,
+    "name": "FLORENCE C. DIPAOLA",
+    "title": "MANAGING DIRECTOR",
+    "image": "/FLORENCE C. DIPAOLA.jpg",
+    "shortDescription": "Former senior financial services executive with diversified background in domestic and international leasing/lending – multiple industry sectors. Specialized in Big Ticket Tax Leveraged Leasing – structuring,",
+    "fullDescription": "Former senior financial services executive with diversified background in domestic and international leasing/lending – multiple industry sectors. Specialized in Big Ticket Tax Leveraged Leasing – structuring, advisory and syndications. Primary and secondary market focus related to investments. Related positions – Managing Director, Bank of America, and Credit Commercial de France. Senior Vice President, GE Capital, Transamerica Finance Corporation, MetLife Capital. Vice President, Citibank, Xerox Credit Corp."
+  },
+  {
     "id": 7,
     "name": "ROBERT FARLEY",
     "title": "MANAGING DIRECTOR",
     "image": "/ROBERT FARLEY.jpg",
     "shortDescription": "Independent consultant. Former Managing Director and Head of North American Sales & Relationship Management covering Financial Intermediaries for BNP Paribas’ Global Securities Services. Prior to BNP Paribas, he",
     "fullDescription": "Independent consultant. Former Managing Director and Head of North American Sales & Relationship Management covering Financial Intermediaries for BNP Paribas’ Global Securities Services. Prior to BNP Paribas, he worked at heritage JP Morgan’s Morgan Guaranty Trust Company and Citibank, N.A. in the Financial Institutions Group. BS Fairfield University."
+  },
+  {
+    "id": 28,
+    "name": "STAN GOLDBERG",
+    "title": "MANAGING DIRECTOR",
+    "image": "/STAN_GOLD2.jpg",
+    "shortDescription": "Stan Goldberg was a partner in the law firm of Platzer Swergold, Levine Goldberg Katz and Jaslow,  LLP for in excess of 25 years and served 'Of Counsel' to the Firm for an additional 5 years after his retirement.  His areas of practice",
+    "fullDescription": "Stan Goldberg was a partner in the law firm of Platzer Swergold, Levine Goldberg Katz and Jaslow,  LLP for in excess of 25 years and served 'Of Counsel' to the Firm for an additional 5 years after his retirement.  His areas of practice included representing national and regional banks in the origination of asset-based and commercial real estate loans as well  as work outs of distressed  debt.  He also represented  buyers and sellers in corporate and real estate transactions. and  Chapter 11 debtors, secured parties and Creditors' Committees in transactional corporate bankruptcy matters.  Stan litigated the enforcement of defaulted loans, general commercial and contract disputes in the State and Federal Courts in New York."
   },
   {
     "id": 8,
@@ -195,12 +203,28 @@ const members = [
     "fullDescription": "CEO, Board member, investor and executive leader with a broad background in leading and managing subscription based membership businesses. Former Chairman and CEO at Vistage a Private Equity acquired company. Sold in 2018. Served as a Director at The Advisory Board Company (NASDAQ listed) sold in 2017 for $2.5B. Board member and strategic advisor at venture backed businesses and not-for profit boards. Experience in leading and managing several businesses, including President, Executive Programs at Gartner (NYSE) and SVP at Warner Music Group. Coauthored book “The Power of Peers”. BA Hebrew University of Jerusalem."
   },
   {
+    "id": 29,
+    "name": "GLEN STEIN",
+    "title": "MANAGING DIRECTOR",
+    "image": "/GlenStein.jpg",
+    "shortDescription": "Corporate finance strategist, advising owners of middle-market companies on debt, equity, acquisition financing and M&A.  View opportunities from multiple perspectives, having started my career on Wall Street as an investment banker in",
+    "fullDescription": "Corporate finance strategist, advising owners of middle-market companies on debt, equity, acquisition financing and M&A.  View opportunities from multiple perspectives, having started my career on Wall Street as an investment banker in the asset-backed securities group of Prudential Securities, after practicing transactional law at Pillsbury Winthrop. For the last 30 years, served as lender, borrower, CFO, founder and board member of multiple growth companies, completing institutional financings, 40+ acquisitions and several successful exits. Industry expertise in commercial, consumer and asset-based lending, ambulatory healthcare, commercial real estate, financial services and technology. YPO member. JD Columbia University, BA Amherst College."
+  },
+  {
     "id": 24,
     "name": "HOWARD K. WEBER",
     "title": "MANAGING DIRECTOR",
     "image": "/HOWARD K. WEBER.jpg",
     "shortDescription": "Former senior financial services executive with experience in asset based financing and other tax related structures. Developed and marketed a computer model to analyze tax oriented leasing transactions",
     "fullDescription": "Former senior financial services executive with experience in asset based financing and other tax related structures. Developed and marketed a computer model to analyze tax oriented leasing transactions. Managed leasing portfolio for a major bank. Placed equity investments in various lease transactions (Aircraft, rail, trucks, heavy equipment, etc.) with banks and corporate investors. Positions with Chase Manhattan Bank, Bankers Trust, Lehman Brothers, and Dresdner Bank.BS Manhattan College, MBA Rutgers University."
+  },
+  {
+    "id": 27,
+    "name": "JORDAN WELTMAN",
+    "title": "MANAGING DIRECTOR",
+    "image": "/jswimage.jpg",
+    "shortDescription": "Retired Vice President-Global Head Customer Finance at Boeing Capital. Among roles at The Boeing Company, served as chairman of the Delta Air Lines creditors’ committee and co-chair of the American Airlines creditors’",
+    "fullDescription": "Retired Vice President-Global Head Customer Finance at Boeing Capital. Among roles at The Boeing Company, served as chairman of the Delta Air Lines creditors’ committee and co-chair of the American Airlines creditors’ committee during the bankruptcy proceedings for those two companies. BA Yale College, JD University of Pennsylvania Law School."
   },
   {
     "id": 25,
@@ -217,30 +241,6 @@ const members = [
     "image": "/MICHAEL P. ZARRILLI.jpg",
     "shortDescription": "Michael P. Zarrilli has extensive experience and expertise in Finance and Investments. He spent 32 years with JP Morgan and predecessors in multiple managerial and transactional roles involving all aspects of fixed",
     "fullDescription": "Michael P. Zarrilli has extensive experience and expertise in Finance and Investments. He spent 32 years with JP Morgan and predecessors in multiple managerial and transactional roles involving all aspects of fixed income including bonds, lending, bankruptcy, CLO’s and Structured Credit. For 12 years, he was Investment Committee member and COO for KLS Diversified Asset Management LP, which was a $4 billion fixed income hedge fund with global clients investing in rates, credit and structured credit markets. He serves on several Investment Committees, including WPI and Telluride Mountain Village Owners Association."
-  },
-  {
-    "id": 27,
-    "name": "JORDAN WELTMAN",
-    "title": "MANAGING DIRECTOR",
-    "image": "/jswimage.jpg",
-    "shortDescription": "Retired Vice President-Global Head Customer Finance at Boeing Capital. Among roles at The Boeing Company, served as chairman of the Delta Air Lines creditors’ committee and co-chair of the American Airlines creditors’",
-    "fullDescription": "Retired Vice President-Global Head Customer Finance at Boeing Capital. Among roles at The Boeing Company, served as chairman of the Delta Air Lines creditors’ committee and co-chair of the American Airlines creditors’ committee during the bankruptcy proceedings for those two companies. BA Yale College, JD University of Pennsylvania Law School."
-  },
-  {
-    "id": 28,
-    "name": "STAN GOLDBERG",
-    "title": "MANAGING DIRECTOR",
-    "image": "/STAN_GOLD2.jpg",
-    "shortDescription": "Stan Goldberg was a partner in the law firm of Platzer Swergold, Levine Goldberg Katz and Jaslow,  LLP for in excess of 25 years and served 'Of Counsel' to the Firm for an additional 5 years after his retirement.  His areas of practice",
-    "fullDescription": "Stan Goldberg was a partner in the law firm of Platzer Swergold, Levine Goldberg Katz and Jaslow,  LLP for in excess of 25 years and served 'Of Counsel' to the Firm for an additional 5 years after his retirement.  His areas of practice included representing national and regional banks in the origination of asset-based and commercial real estate loans as well  as work outs of distressed  debt.  He also represented  buyers and sellers in corporate and real estate transactions. and  Chapter 11 debtors, secured parties and Creditors' Committees in transactional corporate bankruptcy matters.  Stan litigated the enforcement of defaulted loans, general commercial and contract disputes in the State and Federal Courts in New York."
-  },
-  {
-    "id": 29,
-    "name": "GLEN STEIN",
-    "title": "MANAGING DIRECTOR",
-    "image": "/GlenStein.jpg",
-    "shortDescription": "Corporate finance strategist, advising owners of middle-market companies on debt, equity, acquisition financing and M&A.  View opportunities from multiple perspectives, having started my career on Wall Street as an investment banker in",
-    "fullDescription": "Corporate finance strategist, advising owners of middle-market companies on debt, equity, acquisition financing and M&A.  View opportunities from multiple perspectives, having started my career on Wall Street as an investment banker in the asset-backed securities group of Prudential Securities, after practicing transactional law at Pillsbury Winthrop. For the last 30 years, served as lender, borrower, CFO, founder and board member of multiple growth companies, completing institutional financings, 40+ acquisitions and several successful exits. Industry expertise in commercial, consumer and asset-based lending, ambulatory healthcare, commercial real estate, financial services and technology. YPO member. JD Columbia University, BA Amherst College."
   }
   
 ];
