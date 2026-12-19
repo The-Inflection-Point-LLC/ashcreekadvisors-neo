@@ -8,3 +8,5 @@ out
 # Ignore next.js build output
 .next
 
+# Local project notes and change history
+/PROJECT_MEMORY.md
