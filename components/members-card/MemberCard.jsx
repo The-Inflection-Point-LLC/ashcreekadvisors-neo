@@ -14,8 +14,7 @@ const MemberCard = ({ member }) => {
         <img
           src={member.image}
           alt={member.name}
-          //className="w-full h-48 object-cover mb-4"
-          className="w-full h-58 object-cover rounded-xl shadow mb-4" 
+          className="w-full aspect-square object-cover object-top rounded-xl shadow mb-4"
         />
         <h3 className="text-lg font-bold text-black mb-1 uppercase">
           {member.name}
